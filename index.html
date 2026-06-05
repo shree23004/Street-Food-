@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Street Food — Your favorite night-market street eats delivered hot to your door. Order from the best local restaurants and street food vendors.">
+  <meta name="theme-color" content="#1A0F05">
+  <title>Street Food — Night Market Eats, Delivered Hot</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+       ============================ -->
+  <nav class="nav" id="main-nav">
+    <div class="container">
+      <a href="#" class="nav-logo" id="logo">
+        <span class="logo-icon">🔥</span>
+        Street Food
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#hero" id="nav-home">Home</a>
+        <a href="#categories" id="nav-menu">Menu</a>
+        <a href="#restaurants" id="nav-restaurants">Restaurants</a>
+        <a href="#how-it-works" id="nav-how">How It Works</a>
+        <a href="#cta" id="nav-download">Get App</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="nav-cart" id="cart-btn" aria-label="Shopping cart">
+          🛒
+          <span class="cart-count">3</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================
+       HERO SECTION
+       ============================ -->
+  <section class="hero section" id="hero">
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="text-label hero-label">🔥 #1 Street Food Delivery</span>
+        <h1 class="hero-title">
+          Street Eats,<br>
+          Delivered <span class="highlight">Hot.</span>
+        </h1>
+        <p class="hero-subtitle">
+          From sizzling night-market stalls to your doorstep in minutes. 
+          Discover the best local street food, made by real vendors who know flavor.
+        </p>
+        <div class="hero-actions">
+          <a href="#popular" class="btn btn-primary btn-lg" id="hero-cta">
+            Order Now →
+          </a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg" id="hero-secondary-cta">
+            How It Works
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Vendors</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">30min</div>
+            <div class="stat-label">Avg Delivery</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">4.9★</div>
+            <div class="stat-label">App Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-image-wrapper">
+          <img src="assets/hero.png" alt="Vibrant street food spread with ramen, tacos, skewers and noodles on butcher paper" id="hero-image">
+        </div>
+
+        <!-- Floating info cards -->
+        <div class="hero-float-card card-top" id="float-delivery">
+          <div class="float-icon">⚡</div>
+          <div>
+            <div class="float-text">Lightning Fast</div>
+            <div class="float-subtext">18 min delivery</div>
+          </div>
+        </div>
+
+        <div class="hero-float-card card-bottom" id="float-rating">
+          <div class="float-icon">⭐</div>
+          <div>
+            <div class="float-text">Top Rated</div>
+            <div class="float-subtext">4.9 / 5.0 stars</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOD CATEGORIES
+       ============================ -->
+  <section class="categories section" id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="text-label section-label">Browse by Category</span>
+        <h1>What Are You Craving?</h1>
+        <p>From fiery noodles to sweet street treats — pick your poison.</p>
+      </div>
+
+      <div class="categories-grid reveal-stagger reveal">
+        <div class="category-card" id="cat-burgers">
+          <span class="category-icon">🍔</span>
+          <div class="category-name">Burgers</div>
+          <div class="category-count">42 spots</div>
+        </div>
+        <div class="category-card" id="cat-pizza">
+          <span class="category-icon">🍕</span>
+          <div class="category-name">Pizza</div>
+          <div class="category-count">38 spots</div>
+        </div>
+        <div class="category-card" id="cat-noodles">
+          <span class="category-icon">🍜</span>
+          <div class="category-name">Noodles</div>
+          <div class="category-count">56 spots</div>
+        </div>
+        <div class="category-card" id="cat-tacos">
+          <span class="category-icon">🌮</span>
+          <div class="category-name">Tacos</div>
+          <div class="category-count">31 spots</div>
+        </div>
+        <div class="category-card" id="cat-desserts">
+          <span class="category-icon">🍩</span>
+          <div class="category-name">Desserts</div>
+          <div class="category-count">27 spots</div>
+        </div>
+        <div class="category-card" id="cat-drinks">
+          <span class="category-icon">🧋</span>
+          <div class="category-name">Drinks</div>
+          <div class="category-count">19 spots</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       POPULAR DISHES
+       ============================ -->
+  <section class="popular-dishes section" id="popular">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="text-label section-label">Most Ordered</span>
+        <h1>Popular Right Now</h1>
+        <p>The dishes everyone's talking about this week. Don't miss out.</p>
+      </div>
+
+      <div class="dishes-grid reveal-stagger reveal">
+        <!-- Dish 1 - Spicy Ramen -->
+        <div class="dish-card" id="dish-ramen">
+          <div class="dish-image">
+            <img src="assets/dishes/ramen.png" alt="Spicy tonkotsu ramen bowl with egg and chashu pork">
+            <span class="badge badge-primary dish-badge">🔥 Bestseller</span>
+            <button class="dish-fav" aria-label="Add to favorites" id="fav-ramen">♡</button>
+          </div>
+          <div class="dish-info">
+            <div class="dish-meta">
+              <span class="dish-restaurant">Tokyo Ramen House</span>
+              <span class="stars">★★★★★ <span class="rating-value">4.9</span></span>
+            </div>
+            <h2 class="dish-name">Spicy Tonkotsu Ramen</h2>
+            <p class="dish-desc">Rich pork bone broth, thin noodles, chashu, soft-boiled egg, nori & spicy chili oil.</p>
+            <div class="dish-footer">
+              <span class="dish-price"><span class="currency">$</span>14.50</span>
+              <button class="dish-add-btn" aria-label="Add Spicy Ramen to cart" id="add-ramen">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 2 - Smash Burger -->
+        <div class="dish-card" id="dish-burger">
+          <div class="dish-image">
+            <img src="assets/dishes/burger.png" alt="Double smash burger with melted cheese">
+            <span class="badge badge-surface dish-badge">👑 Chef's Pick</span>
+            <button class="dish-fav" aria-label="Add to favorites" id="fav-burger">♡</button>
+          </div>
+          <div class="dish-info">
+            <div class="dish-meta">
+              <span class="dish-restaurant">Burger District</span>
+              <span class="stars">★★★★★ <span class="rating-value">4.8</span></span>
+            </div>
+            <h2 class="dish-name">Double Smash Burger</h2>
+            <p class="dish-desc">Two smashed patties, American cheese, caramelized onions, pickles, secret sauce.</p>
+            <div class="dish-footer">
+              <span class="dish-price"><span class="currency">$</span>12.90</span>
+              <button class="dish-add-btn" aria-label="Add Smash Burger to cart" id="add-burger">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 3 - Margherita Pizza -->
+        <div class="dish-card" id="dish-pizza">
+          <div class="dish-image">
+            <img src="assets/dishes/pizza.png" alt="Wood-fired margherita pizza with fresh basil">
+            <button class="dish-fav" aria-label="Add to favorites" id="fav-pizza">♡</button>
+          </div>
+          <div class="dish-info">
+            <div class="dish-meta">
+              <span class="dish-restaurant">Pizza Napoli</span>
+              <span class="stars">★★★★☆ <span class="rating-value">4.7</span></span>
+            </div>
+            <h2 class="dish-name">Margherita Classica</h2>
+            <p class="dish-desc">San Marzano tomatoes, fior di latte mozzarella, fresh basil, extra virgin olive oil.</p>
+            <div class="dish-footer">
+              <span class="dish-price"><span class="currency">$</span>16.00</span>
+              <button class="dish-add-btn" aria-label="Add Margherita Pizza to cart" id="add-pizza">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 4 - Pad Thai -->
+        <div class="dish-card" id="dish-padthai">
+          <div class="dish-image">
+            <img src="assets/dishes/padthai.png" alt="Colorful pad thai with shrimp and peanuts">
+            <span class="badge badge-surface dish-badge">🌶️ Spicy</span>
+            <button class="dish-fav" aria-label="Add to favorites" id="fav-padthai">♡</button>
+          </div>
+          <div class="dish-info">
+            <div class="dish-meta">
+              <span class="dish-restaurant">Thai Street Kitchen</span>
+              <span class="stars">★★★★★ <span class="rating-value">4.8</span></span>
+            </div>
+            <h2 class="dish-name">Shrimp Pad Thai</h2>
+            <p class="dish-desc">Stir-fried rice noodles, tiger shrimp, crushed peanuts, bean sprouts, chili & lime.</p>
+            <div class="dish-footer">
+              <span class="dish-price"><span class="currency">$</span>13.75</span>
+              <button class="dish-add-btn" aria-label="Add Pad Thai to cart" id="add-padthai">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 5 - Street Tacos -->
+        <div class="dish-card" id="dish-tacos">
+          <div class="dish-image">
+            <img src="assets/dishes/tacos.png" alt="Three colorful street tacos with various fillings">
+            <span class="badge badge-primary dish-badge">🔥 Trending</span>
+            <button class="dish-fav" aria-label="Add to favorites" id="fav-tacos">♡</button>
+          </div>
+          <div class="dish-info">
+            <div class="dish-meta">
+              <span class="dish-restaurant">La Calle Tacos</span>
+              <span class="stars">★★★★★ <span class="rating-value">4.9</span></span>
+            </div>
+            <h2 class="dish-name">Taco Trio Platter</h2>
+            <p class="dish-desc">Al pastor, carnitas & baja fish tacos. Corn tortillas, fresh cilantro, salsa verde.</p>
+            <div class="dish-footer">
+              <span class="dish-price"><span class="currency">$</span>11.50</span>
+              <button class="dish-add-btn" aria-label="Add Tacos to cart" id="add-tacos">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 6 - Churros -->
+        <div class="dish-card" id="dish-churros">
+          <div class="dish-image">
+            <img src="assets/dishes/churros.png" alt="Golden cinnamon churros with chocolate dipping sauce">
+            <span class="badge badge-surface dish-badge">🍫 Sweet</span>
+            <button class="dish-fav" aria-label="Add to favorites" id="fav-churros">♡</button>
+          </div>
+          <div class="dish-info">
+            <div class="dish-meta">
+              <span class="dish-restaurant">Dulce Street</span>
+              <span class="stars">★★★★☆ <span class="rating-value">4.6</span></span>
+            </div>
+            <h2 class="dish-name">Churros con Chocolate</h2>
+            <p class="dish-desc">Crispy cinnamon-sugar churros served with dark chocolate & dulce de leche dips.</p>
+            <div class="dish-footer">
+              <span class="dish-price"><span class="currency">$</span>8.50</span>
+              <button class="dish-add-btn" aria-label="Add Churros to cart" id="add-churros">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       HOW IT WORKS
+       ============================ -->
+  <section class="how-it-works section" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="text-label section-label">Simple as 1-2-3</span>
+        <h1>How It Works</h1>
+        <p>Three steps between you and the best street food in town.</p>
+      </div>
+
+      <div class="steps-grid reveal-stagger reveal">
+        <div class="step-card" id="step-browse">
+          <div class="step-number"><span>🔍</span></div>
+          <h3 class="step-title">Browse & Pick</h3>
+          <p class="step-desc">Explore hundreds of street food vendors near you. Filter by cuisine, rating, or delivery time.</p>
+        </div>
+
+        <div class="step-card" id="step-order">
+          <div class="step-number"><span>📱</span></div>
+          <h3 class="step-title">Place Your Order</h3>
+          <p class="step-desc">Customize your meal, add to cart, and checkout in seconds. Pay your way — card, cash, or wallet.</p>
+        </div>
+
+        <div class="step-card" id="step-enjoy">
+          <div class="step-number"><span>🎉</span></div>
+          <h3 class="step-title">Enjoy Hot & Fresh</h3>
+          <p class="step-desc">Track your rider in real-time. Your food arrives hot, fresh, and exactly as the vendor makes it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FEATURED RESTAURANTS
+       ============================ -->
+  <section class="featured-restaurants section" id="restaurants">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="text-label section-label">Curated for You</span>
+        <h1>Featured Vendors</h1>
+        <p>Hand-picked street food legends in your neighborhood.</p>
+      </div>
+
+      <div class="restaurants-grid reveal-stagger reveal">
+        <div class="restaurant-card" id="rest-ramen">
+          <div class="restaurant-image">
+            <img src="assets/dishes/ramen.png" alt="Tokyo Ramen House kitchen">
+          </div>
+          <div class="restaurant-info">
+            <h3 class="restaurant-name">Tokyo Ramen House</h3>
+            <span class="restaurant-cuisine text-label">Japanese • Ramen • Noodles</span>
+            <div class="restaurant-details">
+              <span><span class="detail-icon">⭐</span> 4.9</span>
+              <span><span class="detail-icon">🕐</span> 25 min</span>
+              <span><span class="detail-icon">💰</span> $$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant-card" id="rest-burger">
+          <div class="restaurant-image">
+            <img src="assets/dishes/burger.png" alt="Burger District kitchen">
+          </div>
+          <div class="restaurant-info">
+            <h3 class="restaurant-name">Burger District</h3>
+            <span class="restaurant-cuisine text-label">American • Burgers • Fries</span>
+            <div class="restaurant-details">
+              <span><span class="detail-icon">⭐</span> 4.8</span>
+              <span><span class="detail-icon">🕐</span> 20 min</span>
+              <span><span class="detail-icon">💰</span> $$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant-card" id="rest-thai">
+          <div class="restaurant-image">
+            <img src="assets/dishes/padthai.png" alt="Thai Street Kitchen">
+          </div>
+          <div class="restaurant-info">
+            <h3 class="restaurant-name">Thai Street Kitchen</h3>
+            <span class="restaurant-cuisine text-label">Thai • Noodles • Curry</span>
+            <div class="restaurant-details">
+              <span><span class="detail-icon">⭐</span> 4.8</span>
+              <span><span class="detail-icon">🕐</span> 30 min</span>
+              <span><span class="detail-icon">💰</span> $$</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant-card" id="rest-tacos">
+          <div class="restaurant-image">
+            <img src="assets/dishes/tacos.png" alt="La Calle Tacos stand">
+          </div>
+          <div class="restaurant-info">
+            <h3 class="restaurant-name">La Calle Tacos</h3>
+            <span class="restaurant-cuisine text-label">Mexican • Tacos • Burritos</span>
+            <div class="restaurant-details">
+              <span><span class="detail-icon">⭐</span> 4.9</span>
+              <span><span class="detail-icon">🕐</span> 15 min</span>
+              <span><span class="detail-icon">💰</span> $</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       CTA / APP DOWNLOAD
+       ============================ -->
+  <section class="cta-section section" id="cta">
+    <div class="container">
+      <div class="cta-content reveal">
+        <span class="text-label cta-label">Download the App</span>
+        <h1 class="cta-title">Get Street Food<br>On Your Phone</h1>
+        <p class="cta-desc">
+          Order faster, track your rider live, and unlock app-only deals. 
+          Available on iOS and Android — free forever.
+        </p>
+        <div class="cta-stores">
+          <a href="#" class="store-btn" id="btn-appstore">
+            <span class="store-icon">🍎</span>
+            <span class="store-text">
+              <small>Download on the</small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+          <a href="#" class="store-btn" id="btn-playstore">
+            <span class="store-icon">▶️</span>
+            <span class="store-text">
+              <small>Get it on</small>
+              <strong>Google Play</strong>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="cta-visual reveal">
+        <div class="cta-phone">
+          <img src="assets/hero.png" alt="Street Food app on mobile phone showing food delivery interface" id="cta-phone-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span>🔥</span> Street Food
+          </div>
+          <p class="footer-desc">
+            From the night market to your door. We connect you with the most authentic street food vendors in your city.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram" id="social-instagram">📷</a>
+            <a href="#" aria-label="Twitter" id="social-twitter">🐦</a>
+            <a href="#" aria-label="Facebook" id="social-facebook">📘</a>
+            <a href="#" aria-label="TikTok" id="social-tiktok">🎵</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="#" id="footer-about">About Us</a></li>
+            <li><a href="#" id="footer-careers">Careers</a></li>
+            <li><a href="#" id="footer-blog">Blog</a></li>
+            <li><a href="#" id="footer-press">Press</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#" id="footer-help">Help Center</a></li>
+            <li><a href="#" id="footer-safety">Safety</a></li>
+            <li><a href="#" id="footer-partner">Partner With Us</a></li>
+            <li><a href="#" id="footer-faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@streetfood.com" id="footer-email">hello@streetfood.com</a></li>
+            <li><a href="tel:+18005553456" id="footer-phone">1-800-555-EATS</a></li>
+            <li><a href="#" id="footer-locations">Our Cities</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Street Food Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#" id="footer-terms">Terms of Service</a>
+          <a href="#" id="footer-privacy">Privacy Policy</a>
+          <a href="#" id="footer-cookies">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       JAVASCRIPT
+       ============================ -->
+  <script>
+    // ---- Navbar scroll shadow ----
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // ---- Hamburger toggle ----
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile menu when clicking a link
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // ---- Scroll reveal animation ----
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -60px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // ---- Favorite heart toggle ----
+    document.querySelectorAll('.dish-fav').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.textContent = btn.textContent === '♡' ? '♥' : '♡';
+        btn.style.color = btn.textContent === '♥' ? '#F23C3C' : '';
+      });
+    });
+
+    // ---- Add to cart micro-animation ----
+    document.querySelectorAll('.dish-add-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.textContent = '✓';
+        btn.style.backgroundColor = '#1A0F05';
+        setTimeout(() => {
+          btn.textContent = '+';
+          btn.style.backgroundColor = '';
+        }, 1200);
+      });
+    });
+
+    // ---- Smooth scroll for nav links ----
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        e.preventDefault();
+        const target = document.querySelector(targetId);
+        if (target) {
+          const offset = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-height')) || 72;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
